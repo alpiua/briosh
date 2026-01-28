@@ -1,0 +1,498 @@
+{
+    "promo_schedule": [
+        {
+            "network": "Варус",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "start_date": "2025-11-01",
+            "end_date": "2025-11-15",
+            "discount_pct": 20,
+            "activation_cost": 500
+        },
+        {
+            "network": "Сільпо",
+            "product": "Торт Київський 1кг",
+            "start_date": "2025-10-01",
+            "end_date": "2025-10-14",
+            "discount_pct": 15,
+            "activation_cost": 1000
+        }
+    ],
+    "sales_history": [
+        {
+            "date": "2025-10-01",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 320,
+            "sales_uah": 50720,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-10-08",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 345,
+            "sales_uah": 54684,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-10-15",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 358,
+            "sales_uah": 56747,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-10-22",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 372,
+            "sales_uah": 58967,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 365,
+            "sales_uah": 57855,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-11-08",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 378,
+            "sales_uah": 59916,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 380,
+            "sales_uah": 60245,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-12-08",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 395,
+            "sales_uah": 62624,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-12-15",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 366,
+            "sales_uah": 58025,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-12-22",
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "network": "Варус",
+            "sales_units": 412,
+            "sales_uah": 65302,
+            "margin_pct": 63.62
+        },
+        {
+            "date": "2025-10-01",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 480,
+            "sales_uah": 96000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-10-08",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 495,
+            "sales_uah": 99000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-10-15",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 510,
+            "sales_uah": 102000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 505,
+            "sales_uah": 101000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 520,
+            "sales_uah": 104000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-12-08",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 480,
+            "sales_uah": 96000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-12-15",
+            "product": "Торт Київський 1кг",
+            "network": "Сільпо",
+            "sales_units": 535,
+            "sales_uah": 107000,
+            "margin_pct": 55.5
+        },
+        {
+            "date": "2025-10-01",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 850,
+            "sales_uah": 119000,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-10-08",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 870,
+            "sales_uah": 121800,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 880,
+            "sales_uah": 123200,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 890,
+            "sales_uah": 124600,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-12-08",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 920,
+            "sales_uah": 128800,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-12-15",
+            "product": "Торт Наполеон 1кг",
+            "network": "АТБ",
+            "sales_units": 905,
+            "sales_uah": 126700,
+            "margin_pct": 48.2
+        },
+        {
+            "date": "2025-10-01",
+            "product": "Еклер Солона карамель 80г",
+            "network": "Сільпо",
+            "sales_units": 1200,
+            "sales_uah": 54000,
+            "margin_pct": 58.5
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Еклер Солона карамель 80г",
+            "network": "Сільпо",
+            "sales_units": 1350,
+            "sales_uah": 60750,
+            "margin_pct": 58.5
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Еклер Солона карамель 80г",
+            "network": "Сільпо",
+            "sales_units": 1420,
+            "sales_uah": 63900,
+            "margin_pct": 58.5
+        },
+        {
+            "date": "2025-12-08",
+            "product": "Еклер Солона карамель 80г",
+            "network": "Сільпо",
+            "sales_units": 1380,
+            "sales_uah": 62100,
+            "margin_pct": 58.5
+        },
+        {
+            "date": "2025-10-01",
+            "product": "Профітролі Вершки 200г",
+            "network": "Варус",
+            "sales_units": 680,
+            "sales_uah": 51000,
+            "margin_pct": 52.3
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Профітролі Вершки 200г",
+            "network": "Варус",
+            "sales_units": 720,
+            "sales_uah": 54000,
+            "margin_pct": 52.3
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Профітролі Вершки 200г",
+            "network": "Варус",
+            "sales_units": 750,
+            "sales_uah": 56250,
+            "margin_pct": 52.3
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Торт Тірамісу 1кг",
+            "network": "Novus",
+            "sales_units": 280,
+            "sales_uah": 70000,
+            "margin_pct": 56.2
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Торт Тірамісу 1кг",
+            "network": "Novus",
+            "sales_units": 310,
+            "sales_uah": 77500,
+            "margin_pct": 56.2
+        },
+        {
+            "date": "2025-12-08",
+            "product": "Торт Тірамісу 1кг",
+            "network": "Novus",
+            "sales_units": 295,
+            "sales_uah": 73750,
+            "margin_pct": 56.2
+        },
+        {
+            "date": "2025-10-01",
+            "product": "Торт До Чаю 0.5кг",
+            "network": "Фора",
+            "sales_units": 420,
+            "sales_uah": 50400,
+            "margin_pct": 60.1
+        },
+        {
+            "date": "2025-11-01",
+            "product": "Торт До Чаю 0.5кг",
+            "network": "Фора",
+            "sales_units": 450,
+            "sales_uah": 54000,
+            "margin_pct": 60.1
+        },
+        {
+            "date": "2025-12-01",
+            "product": "Торт До Чаю 0.5кг",
+            "network": "Фора",
+            "sales_units": 465,
+            "sales_uah": 55800,
+            "margin_pct": 60.1
+        }
+    ],
+    "client_finances": [
+        {
+            "network": "Варус",
+            "bonus_pct": 11.5,
+            "return_plan_pct": 2.0,
+            "return_fact_pct": 0.5,
+            "compensation_pct": 0
+        },
+        {
+            "network": "Сільпо",
+            "bonus_pct": 14.0,
+            "return_plan_pct": 3.0,
+            "return_fact_pct": 1.2,
+            "compensation_pct": 0
+        },
+        {
+            "network": "АТБ",
+            "bonus_pct": 8.5,
+            "return_plan_pct": 2.5,
+            "return_fact_pct": 1.0,
+            "compensation_pct": 0
+        },
+        {
+            "network": "Фора",
+            "bonus_pct": 12.0,
+            "return_plan_pct": 2.8,
+            "return_fact_pct": 0.8,
+            "compensation_pct": 0
+        },
+        {
+            "network": "Метро",
+            "bonus_pct": 10.0,
+            "return_plan_pct": 2.2,
+            "return_fact_pct": 0.9,
+            "compensation_pct": 0
+        },
+        {
+            "network": "Auchan",
+            "bonus_pct": 9.5,
+            "return_plan_pct": 2.0,
+            "return_fact_pct": 0.7,
+            "compensation_pct": 0
+        },
+        {
+            "network": "Novus",
+            "bonus_pct": 13.0,
+            "return_plan_pct": 2.5,
+            "return_fact_pct": 1.0,
+            "compensation_pct": 0
+        }
+    ],
+    "cost_standards": [
+        {
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "chef_salary": 3.5,
+            "variable_coeff": 0.155,
+            "retail_price": 180,
+            "cost_price": 61.37
+        },
+        {
+            "product": "Торт Київський 1кг",
+            "chef_salary": 4.2,
+            "variable_coeff": 0.155,
+            "retail_price": 200,
+            "cost_price": 89.0
+        },
+        {
+            "product": "Торт Наполеон 1кг",
+            "chef_salary": 5.0,
+            "variable_coeff": 0.155,
+            "retail_price": 220,
+            "cost_price": 95.0
+        },
+        {
+            "product": "Торт Тірамісу 1кг",
+            "chef_salary": 4.5,
+            "variable_coeff": 0.155,
+            "retail_price": 250,
+            "cost_price": 110.0
+        },
+        {
+            "product": "Торт До Чаю 0.5кг",
+            "chef_salary": 2.5,
+            "variable_coeff": 0.155,
+            "retail_price": 120,
+            "cost_price": 48.0
+        },
+        {
+            "product": "Еклер Солона карамель 80г",
+            "chef_salary": 1.5,
+            "variable_coeff": 0.155,
+            "retail_price": 45,
+            "cost_price": 18.0
+        },
+        {
+            "product": "Профітролі Вершки 200г",
+            "chef_salary": 2.0,
+            "variable_coeff": 0.155,
+            "retail_price": 75,
+            "cost_price": 32.0
+        }
+    ],
+    "product_catalog": [
+        {
+            "product": "Торт Пінчер з вишнею 0.8кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Торт Пінчер Міні з вишнею 0.4кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Торт Київський 1кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Торт Наполеон 1кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Торт Наполеон порційний 150г",
+            "group": "Тістечка порційні"
+        },
+        {
+            "product": "Торт Тірамісу 1кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Торт До Чаю 0.5кг",
+            "group": "Торти круглі"
+        },
+        {
+            "product": "Еклер Солона карамель 80г",
+            "group": "Еклери"
+        },
+        {
+            "product": "Еклер Шоколадний 80г",
+            "group": "Еклери"
+        },
+        {
+            "product": "Еклер Ванільний 80г",
+            "group": "Еклери"
+        },
+        {
+            "product": "Профітролі Вершки 200г",
+            "group": "Профітролі"
+        },
+        {
+            "product": "Профітролі Заварний крем 200г",
+            "group": "Профітролі"
+        },
+        {
+            "product": "Профітролі Згущене молоко 200г",
+            "group": "Профітролі"
+        },
+        {
+            "product": "Профітролі Творожні 200г",
+            "group": "Профітролі"
+        },
+        {
+            "product": "Макаронс Фіст Яго Шок 6шт",
+            "group": "Макаронс"
+        },
+        {
+            "product": "Макаронс Асорті 12шт",
+            "group": "Макаронс"
+        },
+        {
+            "product": "Булочка Бріош 100г",
+            "group": "Випічка"
+        },
+        {
+            "product": "Круасан з шоколадом 80г",
+            "group": "Випічка"
+        },
+        {
+            "product": "Тістечко Картопля 100г",
+            "group": "Тістечка порційні"
+        },
+        {
+            "product": "Тістечко Медовик 150г",
+            "group": "Тістечка порційні"
+        }
+    ],
+    "settings": {
+        "variable_cost_coeff": 0.155,
+        "etalon_shift_days": 32
+    }
+}
